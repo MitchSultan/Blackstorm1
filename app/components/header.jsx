@@ -33,11 +33,8 @@ export function Header() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
-            <Button variant="ghost" className="hidden sm:inline-flex">
-              Search
-            </Button>
-            <Button>Enquire</Button>
+          <div className=" flex items-center gap-2">
+            
 
             <button
               type="button"
@@ -97,7 +94,7 @@ export function Header() {
                   {label}
                 </a>
               ))}
-              <div className="mt-2 flex gap-2 px-1 sm:hidden">
+              <div className="sm:hidden mt-2 flex gap-2 px-1 ">
                 <Button variant="ghost" className="flex-1">
                   Search
                 </Button>

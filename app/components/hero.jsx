@@ -19,7 +19,7 @@ export function Hero() {
          
         </div>
 
-        <div className="mt-24 overflow-hidden rounded-3xl border border-black/5 bg-white/40">
+        <div className="mt-24 w-full rounded-3xl border border-black/5 bg-white/40">
           <div className="relative aspect-[16/9] w-full md:aspect-[21/9]">
             <Image
               src="/hero.jpg"

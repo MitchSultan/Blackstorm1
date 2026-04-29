@@ -23,11 +23,10 @@ export function SplitFeature() {
               HOW WE WORK
             </p>
             <h3 className="mt-2 text-2xl font-semibold text-black/80 md:text-3xl">
-              Let’s join forces to create lasting, positive change.
+            Join a team building Queensland's future
             </h3>
             <p className="mt-4 text-sm leading-6 text-black/60">
-              We go above & beyond to deliver exceptional educational facilities
-              because we care—about students, communities, and the future.
+            Whether you're a graduate who wants to get their hands dirty on real projects or a seasoned RPEQ professional ready for a change, Blackstorm Engineers is always open to conversations with driven engineers.
             </p>
             <div className="mt-6 flex gap-2">
               <Button>Get in touch</Button>

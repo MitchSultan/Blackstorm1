@@ -2,6 +2,7 @@ import { Header } from "@/app/components/header";
 import { Hero } from "@/app/components/hero";
 import { Mission } from "@/app/components/mission";
 import { Missi } from "@/app/components/missi";
+import { ImpactStats } from "@/app/components/stats";
 import { Partners } from "@/app/components/partner";
 import { FullBleedPhoto } from "@/app/components/fullbleed";
 import { SplitFeature } from "@/app/components/splitfeature";
@@ -15,6 +16,7 @@ export default function Page() {
         <Hero />
         <Missi />
         <Mission />
+        <ImpactStats />
         <Partners />
         <FullBleedPhoto />
         <SplitFeature />  

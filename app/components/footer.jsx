@@ -14,12 +14,13 @@ export function FooterPanel() {
           <div className="grid gap-10 md:grid-cols-[1.2fr_1fr] md:items-start">
             <div>
               <h3 className="text-2xl font-semibold leading-tight md:text-3xl">
-                Embrace momentum.
+              Solve complex problems.
                 <br />
-                Enhance education.
+                 Build smart solutions.
               </h3>
               <p className="mt-3 max-w-md text-sm leading-6 text-white/85">
-                A modern delivery partner for inspiring learning environments.
+               
+Reach out to our team for a no-obligation consultation on your next project no matter the scale or discipline
               </p>
             </div>
 
@@ -44,7 +45,7 @@ export function FooterPanel() {
           </div>
 
           <div className="mt-10 border-t border-white/20 pt-6 text-xs text-white/80">
-            © {new Date().getFullYear()} Your Client. All rights reserved.
+            © {new Date().getFullYear()} ©  Blackstorm Engineers Pty Ltd. All rights reserved.
           </div>
         </div>
       </Container>

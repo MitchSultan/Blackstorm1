@@ -18,12 +18,21 @@ export function Partners() {
           </p>
 
           <div className="mt-6 flex flex-wrap items-center gap-2">
-            {["Partner One", "Partner Two", "Partner Three", "Partner Four"].map((x) => (
+            {[
+              { src: "/qln.png", alt: "QLD Government" },
+              { src: "/pe.png", alt: "Partner logo" },
+              { src: "/unh.png", alt: "UNHCR" },
+              { src: "/med.png", alt: "Partner logo" },
+            ].map((p, i) => (
               <span
-                key={x}
+                key={`${p.src}-${i}`}
                 className="rounded-full border border-black/10 bg-white/70 px-3 py-1 text-xs text-black/60"
               >
-                {x}
+                <img
+                  src={p.src}
+                  alt={p.alt}
+                  className="h-6 md:h-32 w-auto object-contain opacity-80"
+                />
               </span>
             ))}
           </div>
