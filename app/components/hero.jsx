@@ -22,7 +22,7 @@ export function Hero() {
         <div className="mt-24 w-full rounded-3xl border border-black/5 bg-white/40">
           <div className="relative aspect-[16/9] w-full md:aspect-[21/9]">
             <Image
-              src="/hero.jpg"
+              src="https://cdn.cosmos.so/3a1aa89c-bbcc-410d-9eea-6421d5934e2a?format=jpeg"
               alt="Hero image"
               fill
               className="object-cover"

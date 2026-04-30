@@ -73,7 +73,7 @@ export function ImpactStats() {
         <div className="rounded-3xl border border-black/5 bg-white/40 px-5 py-10 md:px-10">
           <div className="text-center">
             
-            <h2 className="text-2xl font-semibold text-[#d08a2a] md:text-3xl">
+            <h2 className="text-2xl md:text-5xl font-semibold text-[#d08a2a] ">
               Our impact in numbers
             </h2>
           </div>
